@@ -1,0 +1,809 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mundial 2026//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:⚽ Mundial 2026
+X-WR-TIMEZONE:America/Guayaquil
+X-WR-CALDESC:Todos los partidos de la Copa del Mundo 2026 - Horario Ecuador (UTC-5)
+BEGIN:VEVENT
+UID:mun2026-001@calendar
+SUMMARY:⚽ México vs. Sudáfrica (Grupo A) - Mundial 2026
+DTSTART:20260611T130000
+DTEND:20260611T150000
+LOCATION:Estadio Azteca, Ciudad de México
+DESCRIPTION:Fase de Grupos - Grupo A\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-002@calendar
+SUMMARY:⚽ Corea del Sur vs. Rep. Checa (Grupo A) - Mundial 2026
+DTSTART:20260611T200000
+DTEND:20260611T220000
+LOCATION:Estadio Akron, Guadalajara
+DESCRIPTION:Fase de Grupos - Grupo A\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-003@calendar
+SUMMARY:⚽ Canadá vs. Bosnia y Herzegovina (Grupo B) - Mundial 2026
+DTSTART:20260612T130000
+DTEND:20260612T150000
+LOCATION:BMO Field, Toronto
+DESCRIPTION:Fase de Grupos - Grupo B\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-004@calendar
+SUMMARY:⚽ Estados Unidos vs. Paraguay (Grupo D) - Mundial 2026
+DTSTART:20260612T190000
+DTEND:20260612T210000
+LOCATION:SoFi Stadium, Los Ángeles
+DESCRIPTION:Fase de Grupos - Grupo D\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-005@calendar
+SUMMARY:⚽ Qatar vs. Suiza (Grupo B) - Mundial 2026
+DTSTART:20260613T130000
+DTEND:20260613T150000
+LOCATION:Levi's Stadium, San Francisco
+DESCRIPTION:Fase de Grupos - Grupo B\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-006@calendar
+SUMMARY:⚽ Brasil vs. Marruecos (Grupo C) - Mundial 2026
+DTSTART:20260613T160000
+DTEND:20260613T180000
+LOCATION:MetLife Stadium, Nueva Jersey
+DESCRIPTION:Fase de Grupos - Grupo C\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-007@calendar
+SUMMARY:⚽ Haití vs. Escocia (Grupo C) - Mundial 2026
+DTSTART:20260613T190000
+DTEND:20260613T210000
+LOCATION:Gillette Stadium, Boston
+DESCRIPTION:Fase de Grupos - Grupo C\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-008@calendar
+SUMMARY:⚽ Australia vs. Turquía (Grupo D) - Mundial 2026
+DTSTART:20260613T220000
+DTEND:20260614T000000
+LOCATION:BC Place, Vancouver
+DESCRIPTION:Fase de Grupos - Grupo D\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-009@calendar
+SUMMARY:⚽ Alemania vs. Curazao (Grupo E) - Mundial 2026
+DTSTART:20260614T110000
+DTEND:20260614T130000
+LOCATION:NRG Stadium, Houston
+DESCRIPTION:Fase de Grupos - Grupo E\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-010@calendar
+SUMMARY:⚽ Países Bajos vs. Japón (Grupo F) - Mundial 2026
+DTSTART:20260614T140000
+DTEND:20260614T160000
+LOCATION:AT&T Stadium, Dallas
+DESCRIPTION:Fase de Grupos - Grupo F\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-011@calendar
+SUMMARY:⚽ Costa de Marfil vs. Ecuador (Grupo E) - Mundial 2026
+DTSTART:20260614T170000
+DTEND:20260614T190000
+LOCATION:Lincoln Financial Field, Philadelphia
+DESCRIPTION:Fase de Grupos - Grupo E\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-012@calendar
+SUMMARY:⚽ Suecia vs. Túnez (Grupo F) - Mundial 2026
+DTSTART:20260614T200000
+DTEND:20260614T220000
+LOCATION:Estadio BBVA, Monterrey
+DESCRIPTION:Fase de Grupos - Grupo F\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-013@calendar
+SUMMARY:⚽ España vs. Cabo Verde (Grupo H) - Mundial 2026
+DTSTART:20260615T100000
+DTEND:20260615T120000
+LOCATION:Mercedes-Benz Stadium, Atlanta
+DESCRIPTION:Fase de Grupos - Grupo H\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-014@calendar
+SUMMARY:⚽ Bélgica vs. Egipto (Grupo G) - Mundial 2026
+DTSTART:20260615T130000
+DTEND:20260615T150000
+LOCATION:Lumen Field, Seattle
+DESCRIPTION:Fase de Grupos - Grupo G\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-015@calendar
+SUMMARY:⚽ Arabia Saudita vs. Uruguay (Grupo H) - Mundial 2026
+DTSTART:20260615T160000
+DTEND:20260615T180000
+LOCATION:Hard Rock Stadium, Miami
+DESCRIPTION:Fase de Grupos - Grupo H\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-016@calendar
+SUMMARY:⚽ Irán vs. Nueva Zelanda (Grupo G) - Mundial 2026
+DTSTART:20260615T190000
+DTEND:20260615T210000
+LOCATION:SoFi Stadium, Los Ángeles
+DESCRIPTION:Fase de Grupos - Grupo G\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-017@calendar
+SUMMARY:⚽ Francia vs. Senegal (Grupo I) - Mundial 2026
+DTSTART:20260616T130000
+DTEND:20260616T150000
+LOCATION:MetLife Stadium, Nueva Jersey
+DESCRIPTION:Fase de Grupos - Grupo I\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-018@calendar
+SUMMARY:⚽ Irak vs. Noruega (Grupo I) - Mundial 2026
+DTSTART:20260616T160000
+DTEND:20260616T180000
+LOCATION:Gillette Stadium, Boston
+DESCRIPTION:Fase de Grupos - Grupo I\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-019@calendar
+SUMMARY:⚽ Argentina vs. Argelia (Grupo J) - Mundial 2026
+DTSTART:20260616T190000
+DTEND:20260616T210000
+LOCATION:Arrowhead Stadium, Kansas City
+DESCRIPTION:Fase de Grupos - Grupo J\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-020@calendar
+SUMMARY:⚽ Austria vs. Jordania (Grupo J) - Mundial 2026
+DTSTART:20260616T220000
+DTEND:20260617T000000
+LOCATION:Levi's Stadium, San Francisco
+DESCRIPTION:Fase de Grupos - Grupo J\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-021@calendar
+SUMMARY:⚽ Portugal vs. RD Congo (Grupo K) - Mundial 2026
+DTSTART:20260617T110000
+DTEND:20260617T130000
+LOCATION:NRG Stadium, Houston
+DESCRIPTION:Fase de Grupos - Grupo K\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-022@calendar
+SUMMARY:⚽ Inglaterra vs. Croacia (Grupo L) - Mundial 2026
+DTSTART:20260617T140000
+DTEND:20260617T160000
+LOCATION:AT&T Stadium, Dallas
+DESCRIPTION:Fase de Grupos - Grupo L\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-023@calendar
+SUMMARY:⚽ Ghana vs. Panamá (Grupo L) - Mundial 2026
+DTSTART:20260617T170000
+DTEND:20260617T190000
+LOCATION:BMO Field, Toronto
+DESCRIPTION:Fase de Grupos - Grupo L\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-024@calendar
+SUMMARY:⚽ Uzbekistán vs. Colombia (Grupo K) - Mundial 2026
+DTSTART:20260617T200000
+DTEND:20260617T220000
+LOCATION:Estadio Azteca, Ciudad de México
+DESCRIPTION:Fase de Grupos - Grupo K\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-025@calendar
+SUMMARY:⚽ Rep. Checa vs. Sudáfrica (Grupo A) - Mundial 2026
+DTSTART:20260618T100000
+DTEND:20260618T120000
+LOCATION:Mercedes-Benz Stadium, Atlanta
+DESCRIPTION:Fase de Grupos - Grupo A\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-026@calendar
+SUMMARY:⚽ Suiza vs. Bosnia y Herzegovina (Grupo B) - Mundial 2026
+DTSTART:20260618T130000
+DTEND:20260618T150000
+LOCATION:SoFi Stadium, Los Ángeles
+DESCRIPTION:Fase de Grupos - Grupo B\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-027@calendar
+SUMMARY:⚽ Canadá vs. Qatar (Grupo B) - Mundial 2026
+DTSTART:20260618T160000
+DTEND:20260618T180000
+LOCATION:BC Place, Vancouver
+DESCRIPTION:Fase de Grupos - Grupo B\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-028@calendar
+SUMMARY:⚽ México vs. Corea del Sur (Grupo A) - Mundial 2026
+DTSTART:20260618T190000
+DTEND:20260618T210000
+LOCATION:Estadio Akron, Guadalajara
+DESCRIPTION:Fase de Grupos - Grupo A\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-029@calendar
+SUMMARY:⚽ Estados Unidos vs. Australia (Grupo D) - Mundial 2026
+DTSTART:20260619T130000
+DTEND:20260619T150000
+LOCATION:Lumen Field, Seattle
+DESCRIPTION:Fase de Grupos - Grupo D\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-030@calendar
+SUMMARY:⚽ Escocia vs. Marruecos (Grupo C) - Mundial 2026
+DTSTART:20260619T160000
+DTEND:20260619T180000
+LOCATION:Gillette Stadium, Boston
+DESCRIPTION:Fase de Grupos - Grupo C\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-031@calendar
+SUMMARY:⚽ Brasil vs. Haití (Grupo C) - Mundial 2026
+DTSTART:20260619T183000
+DTEND:20260619T203000
+LOCATION:Lincoln Financial Field, Philadelphia
+DESCRIPTION:Fase de Grupos - Grupo C\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-032@calendar
+SUMMARY:⚽ Turquía vs. Paraguay (Grupo D) - Mundial 2026
+DTSTART:20260619T210000
+DTEND:20260619T230000
+LOCATION:Levi's Stadium, San Francisco
+DESCRIPTION:Fase de Grupos - Grupo D\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-033@calendar
+SUMMARY:⚽ Países Bajos vs. Suecia (Grupo F) - Mundial 2026
+DTSTART:20260620T110000
+DTEND:20260620T130000
+LOCATION:NRG Stadium, Houston
+DESCRIPTION:Fase de Grupos - Grupo F\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-034@calendar
+SUMMARY:⚽ Alemania vs. Costa de Marfil (Grupo E) - Mundial 2026
+DTSTART:20260620T140000
+DTEND:20260620T160000
+LOCATION:BMO Field, Toronto
+DESCRIPTION:Fase de Grupos - Grupo E\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-035@calendar
+SUMMARY:⚽ Ecuador vs. Curazao (Grupo E) - Mundial 2026
+DTSTART:20260620T200000
+DTEND:20260620T220000
+LOCATION:Arrowhead Stadium, Kansas City
+DESCRIPTION:Fase de Grupos - Grupo E\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-036@calendar
+SUMMARY:⚽ Túnez vs. Japón (Grupo F) - Mundial 2026
+DTSTART:20260620T220000
+DTEND:20260621T000000
+LOCATION:Estadio BBVA, Monterrey
+DESCRIPTION:Fase de Grupos - Grupo F\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-037@calendar
+SUMMARY:⚽ España vs. Arabia Saudita (Grupo H) - Mundial 2026
+DTSTART:20260621T100000
+DTEND:20260621T120000
+LOCATION:Mercedes-Benz Stadium, Atlanta
+DESCRIPTION:Fase de Grupos - Grupo H\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-038@calendar
+SUMMARY:⚽ Bélgica vs. Irán (Grupo G) - Mundial 2026
+DTSTART:20260621T130000
+DTEND:20260621T150000
+LOCATION:SoFi Stadium, Los Ángeles
+DESCRIPTION:Fase de Grupos - Grupo G\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-039@calendar
+SUMMARY:⚽ Uruguay vs. Cabo Verde (Grupo H) - Mundial 2026
+DTSTART:20260621T160000
+DTEND:20260621T180000
+LOCATION:Hard Rock Stadium, Miami
+DESCRIPTION:Fase de Grupos - Grupo H\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-040@calendar
+SUMMARY:⚽ Nueva Zelanda vs. Egipto (Grupo G) - Mundial 2026
+DTSTART:20260621T190000
+DTEND:20260621T210000
+LOCATION:BC Place, Vancouver
+DESCRIPTION:Fase de Grupos - Grupo G\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-041@calendar
+SUMMARY:⚽ Argentina vs. Austria (Grupo J) - Mundial 2026
+DTSTART:20260622T110000
+DTEND:20260622T130000
+LOCATION:AT&T Stadium, Dallas
+DESCRIPTION:Fase de Grupos - Grupo J\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-042@calendar
+SUMMARY:⚽ Francia vs. Irak (Grupo I) - Mundial 2026
+DTSTART:20260622T150000
+DTEND:20260622T170000
+LOCATION:Lincoln Financial Field, Philadelphia
+DESCRIPTION:Fase de Grupos - Grupo I\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-043@calendar
+SUMMARY:⚽ Noruega vs. Senegal (Grupo I) - Mundial 2026
+DTSTART:20260622T180000
+DTEND:20260622T200000
+LOCATION:MetLife Stadium, Nueva Jersey
+DESCRIPTION:Fase de Grupos - Grupo I\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-044@calendar
+SUMMARY:⚽ Jordania vs. Argelia (Grupo J) - Mundial 2026
+DTSTART:20260622T210000
+DTEND:20260622T230000
+LOCATION:Levi's Stadium, San Francisco
+DESCRIPTION:Fase de Grupos - Grupo J\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-045@calendar
+SUMMARY:⚽ Portugal vs. Uzbekistán (Grupo K) - Mundial 2026
+DTSTART:20260623T110000
+DTEND:20260623T130000
+LOCATION:NRG Stadium, Houston
+DESCRIPTION:Fase de Grupos - Grupo K\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-046@calendar
+SUMMARY:⚽ Inglaterra vs. Ghana (Grupo L) - Mundial 2026
+DTSTART:20260623T140000
+DTEND:20260623T160000
+LOCATION:Gillette Stadium, Boston
+DESCRIPTION:Fase de Grupos - Grupo L\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-047@calendar
+SUMMARY:⚽ Panamá vs. Croacia (Grupo L) - Mundial 2026
+DTSTART:20260623T170000
+DTEND:20260623T190000
+LOCATION:BMO Field, Toronto
+DESCRIPTION:Fase de Grupos - Grupo L\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-048@calendar
+SUMMARY:⚽ Colombia vs. RD Congo (Grupo K) - Mundial 2026
+DTSTART:20260623T200000
+DTEND:20260623T220000
+LOCATION:Estadio Akron, Guadalajara
+DESCRIPTION:Fase de Grupos - Grupo K\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-049@calendar
+SUMMARY:⚽ Suiza vs. Canadá (Grupo B) - Mundial 2026
+DTSTART:20260624T130000
+DTEND:20260624T150000
+LOCATION:BC Place, Vancouver
+DESCRIPTION:Fase de Grupos - Grupo B (Jornada 3)\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-050@calendar
+SUMMARY:⚽ Bosnia y Herzegovina vs. Qatar (Grupo B) - Mundial 2026
+DTSTART:20260624T130000
+DTEND:20260624T150000
+LOCATION:Lumen Field, Seattle
+DESCRIPTION:Fase de Grupos - Grupo B (Jornada 3)\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-051@calendar
+SUMMARY:⚽ Haití vs. Turquía (Grupo D) - Mundial 2026
+DTSTART:20260624T160000
+DTEND:20260624T180000
+LOCATION:MetLife Stadium, Nueva Jersey
+DESCRIPTION:Fase de Grupos - Grupo D (Jornada 3)\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-052@calendar
+SUMMARY:⚽ Marruecos vs. Brasil (Grupo C) - Mundial 2026
+DTSTART:20260624T160000
+DTEND:20260624T180000
+LOCATION:Hard Rock Stadium, Miami
+DESCRIPTION:Fase de Grupos - Grupo C (Jornada 3)\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-053@calendar
+SUMMARY:⚽ Escocia vs. Haití (Grupo C) - Mundial 2026
+DTSTART:20260624T190000
+DTEND:20260624T210000
+LOCATION:Gillette Stadium, Boston
+DESCRIPTION:Fase de Grupos - Grupo C (Jornada 3)\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-054@calendar
+SUMMARY:⚽ Paraguay vs. Australia (Grupo D) - Mundial 2026
+DTSTART:20260624T190000
+DTEND:20260624T210000
+LOCATION:Levi's Stadium, San Francisco
+DESCRIPTION:Fase de Grupos - Grupo D (Jornada 3)\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-055@calendar
+SUMMARY:⚽ México vs. Uruguay (Grupo A) - Mundial 2026
+DTSTART:20260625T160000
+DTEND:20260625T180000
+LOCATION:Estadio Akron, Guadalajara
+DESCRIPTION:Fase de Grupos - Grupo A (Jornada 3)\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-056@calendar
+SUMMARY:⚽ Sudáfrica vs. Corea del Sur (Grupo A) - Mundial 2026
+DTSTART:20260625T160000
+DTEND:20260625T180000
+LOCATION:Estadio Azteca, Ciudad de México
+DESCRIPTION:Fase de Grupos - Grupo A (Jornada 3)\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-057@calendar
+SUMMARY:⚽ Alemania vs. Ecuador (Grupo E) - Mundial 2026
+DTSTART:20260625T190000
+DTEND:20260625T210000
+LOCATION:NRG Stadium, Houston
+DESCRIPTION:Fase de Grupos - Grupo E (Jornada 3)\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-058@calendar
+SUMMARY:⚽ Costa de Marfil vs. Curazao (Grupo E) - Mundial 2026
+DTSTART:20260625T190000
+DTEND:20260625T210000
+LOCATION:Arrowhead Stadium, Kansas City
+DESCRIPTION:Fase de Grupos - Grupo E (Jornada 3)\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-059@calendar
+SUMMARY:⚽ Países Bajos vs. Túnez (Grupo F) - Mundial 2026
+DTSTART:20260626T130000
+DTEND:20260626T150000
+LOCATION:AT&T Stadium, Dallas
+DESCRIPTION:Fase de Grupos - Grupo F (Jornada 3)\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-060@calendar
+SUMMARY:⚽ Japón vs. Suecia (Grupo F) - Mundial 2026
+DTSTART:20260626T130000
+DTEND:20260626T150000
+LOCATION:Estadio BBVA, Monterrey
+DESCRIPTION:Fase de Grupos - Grupo F (Jornada 3)\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-061@calendar
+SUMMARY:⚽ Bélgica vs. Nueva Zelanda (Grupo G) - Mundial 2026
+DTSTART:20260626T160000
+DTEND:20260626T180000
+LOCATION:BC Place, Vancouver
+DESCRIPTION:Fase de Grupos - Grupo G (Jornada 3)\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-062@calendar
+SUMMARY:⚽ Irán vs. Egipto (Grupo G) - Mundial 2026
+DTSTART:20260626T160000
+DTEND:20260626T180000
+LOCATION:Lumen Field, Seattle
+DESCRIPTION:Fase de Grupos - Grupo G (Jornada 3)\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-063@calendar
+SUMMARY:⚽ España vs. Uruguay (Grupo H) - Mundial 2026
+DTSTART:20260626T190000
+DTEND:20260626T210000
+LOCATION:Hard Rock Stadium, Miami
+DESCRIPTION:Fase de Grupos - Grupo H (Jornada 3)\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-064@calendar
+SUMMARY:⚽ Arabia Saudita vs. Cabo Verde (Grupo H) - Mundial 2026
+DTSTART:20260626T190000
+DTEND:20260626T210000
+LOCATION:Mercedes-Benz Stadium, Atlanta
+DESCRIPTION:Fase de Grupos - Grupo H (Jornada 3)\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-065@calendar
+SUMMARY:⚽ Francia vs. Noruega (Grupo I) - Mundial 2026
+DTSTART:20260627T130000
+DTEND:20260627T150000
+LOCATION:Lincoln Financial Field, Philadelphia
+DESCRIPTION:Fase de Grupos - Grupo I (Jornada 3)\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-066@calendar
+SUMMARY:⚽ Senegal vs. Irak (Grupo I) - Mundial 2026
+DTSTART:20260627T130000
+DTEND:20260627T150000
+LOCATION:MetLife Stadium, Nueva Jersey
+DESCRIPTION:Fase de Grupos - Grupo I (Jornada 3)\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-067@calendar
+SUMMARY:⚽ Argentina vs. Jordania (Grupo J) - Mundial 2026
+DTSTART:20260627T160000
+DTEND:20260627T180000
+LOCATION:Arrowhead Stadium, Kansas City
+DESCRIPTION:Fase de Grupos - Grupo J (Jornada 3)\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-068@calendar
+SUMMARY:⚽ Argelia vs. Austria (Grupo J) - Mundial 2026
+DTSTART:20260627T160000
+DTEND:20260627T180000
+LOCATION:Levi's Stadium, San Francisco
+DESCRIPTION:Fase de Grupos - Grupo J (Jornada 3)\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-069@calendar
+SUMMARY:⚽ Portugal vs. Colombia (Grupo K) - Mundial 2026
+DTSTART:20260627T190000
+DTEND:20260627T210000
+LOCATION:Estadio Akron, Guadalajara
+DESCRIPTION:Fase de Grupos - Grupo K (Jornada 3)\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-070@calendar
+SUMMARY:⚽ RD Congo vs. Uzbekistán (Grupo K) - Mundial 2026
+DTSTART:20260627T190000
+DTEND:20260627T210000
+LOCATION:NRG Stadium, Houston
+DESCRIPTION:Fase de Grupos - Grupo K (Jornada 3)\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-071@calendar
+SUMMARY:⚽ Inglaterra vs. Panamá (Grupo L) - Mundial 2026
+DTSTART:20260627T130000
+DTEND:20260627T150000
+LOCATION:BMO Field, Toronto
+DESCRIPTION:Fase de Grupos - Grupo L (Jornada 3)\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-072@calendar
+SUMMARY:⚽ Croacia vs. Ghana (Grupo L) - Mundial 2026
+DTSTART:20260627T130000
+DTEND:20260627T150000
+LOCATION:AT&T Stadium, Dallas
+DESCRIPTION:Fase de Grupos - Grupo L (Jornada 3)\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-073@calendar
+SUMMARY:⚽ 32avos de Final 1 - Mundial 2026
+DTSTART:20260628T130000
+DTEND:20260628T150000
+LOCATION:Por confirmar
+DESCRIPTION:Dieciseisavos de Final\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-074@calendar
+SUMMARY:⚽ 32avos de Final 2 - Mundial 2026
+DTSTART:20260628T170000
+DTEND:20260628T190000
+LOCATION:Por confirmar
+DESCRIPTION:Dieciseisavos de Final\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-075@calendar
+SUMMARY:⚽ 32avos de Final 3 - Mundial 2026
+DTSTART:20260629T130000
+DTEND:20260629T150000
+LOCATION:Por confirmar
+DESCRIPTION:Dieciseisavos de Final\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-076@calendar
+SUMMARY:⚽ 32avos de Final 4 - Mundial 2026
+DTSTART:20260629T170000
+DTEND:20260629T190000
+LOCATION:Por confirmar
+DESCRIPTION:Dieciseisavos de Final\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-077@calendar
+SUMMARY:⚽ 32avos de Final 5 - Mundial 2026
+DTSTART:20260630T130000
+DTEND:20260630T150000
+LOCATION:Por confirmar
+DESCRIPTION:Dieciseisavos de Final\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-078@calendar
+SUMMARY:⚽ 32avos de Final 6 - Mundial 2026
+DTSTART:20260630T170000
+DTEND:20260630T190000
+LOCATION:Por confirmar
+DESCRIPTION:Dieciseisavos de Final\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-079@calendar
+SUMMARY:⚽ 32avos de Final 7 - Mundial 2026
+DTSTART:20260701T130000
+DTEND:20260701T150000
+LOCATION:Por confirmar
+DESCRIPTION:Dieciseisavos de Final\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-080@calendar
+SUMMARY:⚽ 32avos de Final 8 - Mundial 2026
+DTSTART:20260701T170000
+DTEND:20260701T190000
+LOCATION:Por confirmar
+DESCRIPTION:Dieciseisavos de Final\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-081@calendar
+SUMMARY:⚽ 32avos de Final 9 - Mundial 2026
+DTSTART:20260702T130000
+DTEND:20260702T150000
+LOCATION:Por confirmar
+DESCRIPTION:Dieciseisavos de Final\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-082@calendar
+SUMMARY:⚽ 32avos de Final 10 - Mundial 2026
+DTSTART:20260702T170000
+DTEND:20260702T190000
+LOCATION:Por confirmar
+DESCRIPTION:Dieciseisavos de Final\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-083@calendar
+SUMMARY:⚽ 32avos de Final 11 - Mundial 2026
+DTSTART:20260703T130000
+DTEND:20260703T150000
+LOCATION:Por confirmar
+DESCRIPTION:Dieciseisavos de Final\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-084@calendar
+SUMMARY:⚽ 32avos de Final 12 - Mundial 2026
+DTSTART:20260703T170000
+DTEND:20260703T190000
+LOCATION:Por confirmar
+DESCRIPTION:Dieciseisavos de Final\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-085@calendar
+SUMMARY:⚽ Octavos de Final 1 - Mundial 2026
+DTSTART:20260705T130000
+DTEND:20260705T150000
+LOCATION:Por confirmar
+DESCRIPTION:Octavos de Final\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-086@calendar
+SUMMARY:⚽ Octavos de Final 2 - Mundial 2026
+DTSTART:20260705T170000
+DTEND:20260705T190000
+LOCATION:Por confirmar
+DESCRIPTION:Octavos de Final\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-087@calendar
+SUMMARY:⚽ Octavos de Final 3 - Mundial 2026
+DTSTART:20260706T130000
+DTEND:20260706T150000
+LOCATION:Por confirmar
+DESCRIPTION:Octavos de Final\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-088@calendar
+SUMMARY:⚽ Octavos de Final 4 - Mundial 2026
+DTSTART:20260706T170000
+DTEND:20260706T190000
+LOCATION:Por confirmar
+DESCRIPTION:Octavos de Final\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-089@calendar
+SUMMARY:⚽ Octavos de Final 5 - Mundial 2026
+DTSTART:20260707T130000
+DTEND:20260707T150000
+LOCATION:Por confirmar
+DESCRIPTION:Octavos de Final\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-090@calendar
+SUMMARY:⚽ Octavos de Final 6 - Mundial 2026
+DTSTART:20260707T170000
+DTEND:20260707T190000
+LOCATION:Por confirmar
+DESCRIPTION:Octavos de Final\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-091@calendar
+SUMMARY:⚽ Octavos de Final 7 - Mundial 2026
+DTSTART:20260708T130000
+DTEND:20260708T150000
+LOCATION:Por confirmar
+DESCRIPTION:Octavos de Final\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-092@calendar
+SUMMARY:⚽ Octavos de Final 8 - Mundial 2026
+DTSTART:20260708T170000
+DTEND:20260708T190000
+LOCATION:Por confirmar
+DESCRIPTION:Octavos de Final\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-093@calendar
+SUMMARY:⚽ Cuartos de Final 1 - Mundial 2026
+DTSTART:20260711T130000
+DTEND:20260711T150000
+LOCATION:Por confirmar
+DESCRIPTION:Cuartos de Final\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-094@calendar
+SUMMARY:⚽ Cuartos de Final 2 - Mundial 2026
+DTSTART:20260711T170000
+DTEND:20260711T190000
+LOCATION:Por confirmar
+DESCRIPTION:Cuartos de Final\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-095@calendar
+SUMMARY:⚽ Cuartos de Final 3 - Mundial 2026
+DTSTART:20260712T130000
+DTEND:20260712T150000
+LOCATION:Por confirmar
+DESCRIPTION:Cuartos de Final\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-096@calendar
+SUMMARY:⚽ Cuartos de Final 4 - Mundial 2026
+DTSTART:20260712T170000
+DTEND:20260712T190000
+LOCATION:Por confirmar
+DESCRIPTION:Cuartos de Final\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-097@calendar
+SUMMARY:⚽ Semifinal 1 - Mundial 2026
+DTSTART:20260715T170000
+DTEND:20260715T190000
+LOCATION:AT&T Stadium, Dallas
+DESCRIPTION:Semifinal\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-098@calendar
+SUMMARY:⚽ Semifinal 2 - Mundial 2026
+DTSTART:20260716T170000
+DTEND:20260716T190000
+LOCATION:MetLife Stadium, Nueva Jersey
+DESCRIPTION:Semifinal\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-099@calendar
+SUMMARY:⚽ Tercer Puesto - Mundial 2026
+DTSTART:20260718T140000
+DTEND:20260718T160000
+LOCATION:Hard Rock Stadium, Miami
+DESCRIPTION:Tercer y Cuarto Puesto\nMundial 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:mun2026-100@calendar
+SUMMARY:🏆 FINAL - Copa del Mundo 2026
+DTSTART:20260719T140000
+DTEND:20260719T160000
+LOCATION:MetLife Stadium, Nueva Jersey / Nueva York
+DESCRIPTION:GRAN FINAL - Copa del Mundo FIFA 2026\nMetLife Stadium - East Rutherford, Nueva Jersey
+END:VEVENT
+END:VCALENDAR
